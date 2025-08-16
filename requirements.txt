@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+requests
+httpx
+pdfminer.six
+sentence-transformers
+faiss-cpu
+PyMuPDF
+python-docx
+extract-msg
